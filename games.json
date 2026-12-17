@@ -1,0 +1,57 @@
+{
+  "_readme": "Liste des jeux du studio, lue par chaque app (menu Autres jeux). id App Store rempli = jeu en ligne (ouvre l'App Store) ; id vide = affiché « Bientôt ». key = studioKey de l'app (app_config.txt) : l'app se cache elle-même.",
+  "games": [
+    {
+      "key": "football",
+      "emoji": "⚽",
+      "id": "",
+      "name": {
+        "en": "Football",
+        "fr": "Football",
+        "es": "Fútbol",
+        "de": "Fußball",
+        "it": "Calcio",
+        "pt": "Futebol"
+      }
+    },
+    {
+      "key": "basketball",
+      "emoji": "🏀",
+      "id": "6840596982",
+      "name": {
+        "en": "Basketball",
+        "fr": "Basket",
+        "es": "Básquet",
+        "de": "Basketball",
+        "it": "Basket",
+        "pt": "Basquete"
+      }
+    },
+    {
+      "key": "tennis",
+      "emoji": "🎾",
+      "id": "6843622407",
+      "name": {
+        "en": "Tennis",
+        "fr": "Tennis",
+        "es": "Tenis",
+        "de": "Tennis",
+        "it": "Tennis",
+        "pt": "Tênis"
+      }
+    },
+    {
+      "key": "americanfootball",
+      "emoji": "🏈",
+      "id": "6843361559",
+      "name": {
+        "en": "American Football",
+        "fr": "Football américain",
+        "es": "Fútbol americano",
+        "de": "American Football",
+        "it": "Football americano",
+        "pt": "Futebol americano"
+      }
+    }
+  ]
+}
