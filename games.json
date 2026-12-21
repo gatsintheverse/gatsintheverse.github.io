@@ -6,12 +6,12 @@
       "emoji": "⚽",
       "id": "",
       "name": {
-        "en": "Football",
-        "fr": "Football",
-        "es": "Fútbol",
-        "de": "Fußball",
-        "it": "Calcio",
-        "pt": "Futebol"
+        "en": "Football Quiz",
+        "fr": "Quiz Football",
+        "es": "Quiz de Fútbol",
+        "de": "Fußball-Quiz",
+        "it": "Quiz di Calcio",
+        "pt": "Quiz de Futebol"
       }
     },
     {
@@ -19,12 +19,12 @@
       "emoji": "🏀",
       "id": "6840596982",
       "name": {
-        "en": "Basketball",
-        "fr": "Basket",
-        "es": "Básquet",
-        "de": "Basketball",
-        "it": "Basket",
-        "pt": "Basquete"
+        "en": "Basketball Quiz",
+        "fr": "Quiz Basket",
+        "es": "Quiz de Básquet",
+        "de": "Basketball-Quiz",
+        "it": "Quiz di Basket",
+        "pt": "Quiz de Basquete"
       }
     },
     {
@@ -32,12 +32,12 @@
       "emoji": "🎾",
       "id": "6843622407",
       "name": {
-        "en": "Tennis",
-        "fr": "Tennis",
-        "es": "Tenis",
-        "de": "Tennis",
-        "it": "Tennis",
-        "pt": "Tênis"
+        "en": "Tennis Quiz",
+        "fr": "Quiz Tennis",
+        "es": "Quiz de Tenis",
+        "de": "Tennis-Quiz",
+        "it": "Quiz di Tennis",
+        "pt": "Quiz de Tênis"
       }
     },
     {
@@ -45,12 +45,12 @@
       "emoji": "🏈",
       "id": "6843361559",
       "name": {
-        "en": "American Football",
-        "fr": "Football américain",
-        "es": "Fútbol americano",
-        "de": "American Football",
-        "it": "Football americano",
-        "pt": "Futebol americano"
+        "en": "American Football Quiz",
+        "fr": "Quiz Football américain",
+        "es": "Quiz de Fútbol Americano",
+        "de": "American-Football-Quiz",
+        "it": "Quiz di Football Americano",
+        "pt": "Quiz de Futebol Americano"
       }
     }
   ]
