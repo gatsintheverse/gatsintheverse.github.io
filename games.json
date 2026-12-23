@@ -52,6 +52,19 @@
         "it": "Quiz di Football Americano",
         "pt": "Quiz de Futebol Americano"
       }
+    },
+    {
+      "key": "music",
+      "emoji": "🎵",
+      "id": "",
+      "name": {
+        "en": "Music Quiz",
+        "fr": "Quiz Musique",
+        "es": "Quiz de Música",
+        "de": "Musik-Quiz",
+        "it": "Quiz di Musica",
+        "pt": "Quiz de Música"
+      }
     }
   ]
 }
