@@ -54,6 +54,19 @@
       }
     },
     {
+      "key": "movie",
+      "emoji": "🎬",
+      "id": "6850845004",
+      "name": {
+        "en": "Movie Quiz",
+        "fr": "Quiz Cinéma",
+        "es": "Quiz de Cine",
+        "de": "Film-Quiz",
+        "it": "Quiz di Cinema",
+        "pt": "Quiz de Cinema"
+      }
+    },
+    {
       "key": "music",
       "emoji": "🎵",
       "id": "",
