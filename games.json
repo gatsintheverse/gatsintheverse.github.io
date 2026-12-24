@@ -78,6 +78,19 @@
         "it": "Quiz di Musica",
         "pt": "Quiz de Música"
       }
+    },
+    {
+      "key": "fashion",
+      "emoji": "👠",
+      "id": "6851079377",
+      "name": {
+        "en": "Fashion Quiz",
+        "fr": "Fashion Quiz",
+        "es": "Fashion Quiz",
+        "de": "Fashion Quiz",
+        "it": "Fashion Quiz",
+        "pt": "Fashion Quiz"
+      }
     }
   ]
 }
